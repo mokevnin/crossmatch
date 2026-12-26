@@ -9,6 +9,8 @@ exclude:
   - docs
   - skills-lock.json
   - CLAUDE.md
+  - CONTRIBUTING.md
+  - LICENSE
   - DEVELOPMENT.md
   - CHANGELOG.md
   - cmd
