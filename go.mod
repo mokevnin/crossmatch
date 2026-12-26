@@ -1,6 +1,6 @@
 module github.com/mokevnin/crossmatch
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/go-telegram/bot v1.27.0
