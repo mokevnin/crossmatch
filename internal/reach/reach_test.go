@@ -48,15 +48,11 @@ func TestCalculateMedian(t *testing.T) {
 
 func TestCalculateUsesLatestEligiblePosts(t *testing.T) {
 	now := time.Date(2026, 11, 4, 12, 0, 0, 0, time.UTC)
-	oldest := postsWithViews(now, 0, 100)
-	tied := make([]int64, 20)
-	for i := range tied {
-		tied[i] = int64(i+1) * 100
+	views := []int64{0, 100}
+	for i := 1; i <= 20; i++ {
+		views = append(views, int64(i)*100)
 	}
-	posts := append(oldest, postsWithViews(now, tied...)...)
-	for i := range posts {
-		posts[i].ID = int64(i + 1)
-	}
+	posts := postsWithViews(now, views...)
 	posts[1].PublishedAt = now.Add(-8 * 24 * time.Hour)
 	posts[1].ID = 100 // An older post loses even with a higher ID.
 	last := postsWithViews(now, 50000)[0]
