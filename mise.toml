@@ -1,5 +1,5 @@
 # One toolchain for developers, git hooks and CI: `mise install`, then `mise run check`.
-min_version = "2026.10.4"
+min_version = "2026.12.22"
 
 [settings]
 experimental = true
@@ -7,30 +7,30 @@ experimental = true
 # Secrets come from fnox (fnox.toml): a task gets only the keys it lists in `secrets`.
 [secrets.fnox]
 
-# hk's version must match the package:// import at the top of hk.pkl: bump both together.
 [tools]
-fnox = "1.46.0"
-node = "26.13.0"
-pitchfork = "2.33.0"
-"github:agent-sh/agnix" = "0.60.3"
-"aqua:google/osv-scanner" = "2.7.0"
-jactionlint = "2.4.0"
-"aqua:hadolint/hadolint" = "2.15.1"
-rumdl = "0.3.2"
-typos = "1.52.0"
+fnox = "1.58.0"
+node = "26.15.1"
+pitchfork = "2.42.0"
+"github:agent-sh/agnix" = "0.68.0"
+"aqua:google/osv-scanner" = "2.8.1"
+arbitre = "3.2.0"
+"aqua:hadolint/hadolint" = "2.19.0"
+rumdl = "0.4.5"
+typos = "1.53.0"
+# 0.25.0 ships no build for macOS on Apple silicon.
 lychee = "0.24.2"
-"aqua:betterleaks/betterleaks" = "1.9.0"
-"go:golang.org/x/vuln/cmd/govulncheck" = "1.9.0"
-"github:mokevnin/easement" = "0.4.7"
-"go:github.com/scip-code/scip-go/cmd/scip-go" = "0.2.9"
-"github:sbdchd/squawk" = "2.71.0"
-"github:quarylabs/sqruff" = "0.44.0"
+"aqua:betterleaks/betterleaks" = "2.0.3"
+"go:golang.org/x/vuln/cmd/govulncheck" = "1.11.0"
+"github:mokevnin/easement" = "0.11.4"
+"go:github.com/scip-code/scip-go/cmd/scip-go" = "0.2.10"
+"github:sbdchd/squawk" = "2.77.0"
+"github:quarylabs/sqruff" = "0.45.0"
 go = "1.27.5"
-golangci-lint = "2.15.0"
-hk = "2.11.0"
-pkl = "0.32.2"
-"aqua:sqlc-dev/sqlc" = "1.31.1"
-"go:github.com/pressly/goose/v3/cmd/goose" = "3.29.0"
+golangci-lint = "2.16.0"
+hk = "2.19.0"
+pkl = "0.33.2"
+"aqua:sqlc-dev/sqlc" = "1.32.0"
+"go:github.com/pressly/goose/v3/cmd/goose" = "3.30.2"
 
 # Local services, supervised by pitchfork (`mise daemons`). The postgres preset exports DATABASE_URL,
 # keeps its data between runs and listens on 5433, so that it never meets a Postgres of your own on 5432.

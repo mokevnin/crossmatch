@@ -1,16 +1,15 @@
 title = "crossmatch betterleaks config"
+minVersion = "2.0.0"
+
+# Known non-secrets: a finding is dropped when the filter is true. Keep it narrow (path and rule): a
+# blanket path ignore would hide a real leak that later lands in the same file.
+#
+# The throwaway Postgres user and password of the local development database, bound to 127.0.0.1
+# (compose.yaml and .env.example are gone but stay in the history).
+filter = '''
+finding.rule_id in ["generic-password", "generic-credential-uri"]
+&& matchesAny(attributes["path"], [`^compose\.yaml$`, `^mise\.toml$`, `^\.env\.example$`])
+'''
 
 [extend]
 useDefault = true
-
-# Known non-secrets. Keep these narrow (path and rule): a blanket path ignore would hide a real
-# leak that later lands in the same file.
-
-[[allowlists]]
-description = "The throwaway Postgres user and password of the local development database, bound to 127.0.0.1 (.env.example is gone but stays in the history)"
-targetRules = ["generic-password", "generic-credential-uri"]
-paths = [
-  '''^compose\.yaml$''',
-  '''^mise\.toml$''',
-  '''^\.env\.example$''',
-]

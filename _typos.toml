@@ -1,3 +1,7 @@
 [files]
 # Generated code, lockfiles, third-party skills and the checkouts in .worktrees.
 extend-exclude = ["internal/store", "go.sum", ".agents", ".claude", ".worktrees", "skills-lock.json"]
+
+[default.extend-words]
+# The GitHub Actions linter (https://github.com/jdx/arbitre).
+arbitre = "arbitre"
