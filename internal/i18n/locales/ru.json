@@ -1,3 +1,53 @@
 {
+  "topic_group.business": "Бизнес, финансы и право",
+  "topic.business": "Бизнес и продажи",
+  "topic.crypto": "Криптовалюты",
+  "topic.marketing": "Маркетинг и реклама",
+  "topic.real_estate": "Недвижимость",
+  "topic.law": "Право и налоги",
+  "topic.finance": "Финансы и инвестиции",
+
+  "topic_group.home": "Дом, семья и покупки",
+  "topic.home": "Дом и интерьер",
+  "topic.food": "Еда и кулинария",
+  "topic.animals": "Животные и природа",
+  "topic.shopping": "Покупки и скидки",
+  "topic.family": "Семья и дети",
+
+  "topic_group.health": "Здоровье и образ жизни",
+  "topic.health": "Здоровье и медицина",
+  "topic.beauty": "Красота и мода",
+  "topic.psychology": "Психология и саморазвитие",
+  "topic.sports": "Спорт и фитнес",
+
+  "topic_group.knowledge": "Знания и технологии",
+  "topic.tech": "IT и технологии",
+  "topic.languages": "Иностранные языки",
+  "topic.education": "Наука, история и образование",
+  "topic.careers": "Работа и карьера",
+
+  "topic_group.culture": "Культура и творчество",
+  "topic.art": "Искусство и дизайн",
+  "topic.books": "Книги и литература",
+  "topic.music": "Музыка",
+  "topic.photography": "Фото и видео",
+  "topic.hobbies": "Хобби и рукоделие",
+
+  "topic_group.society": "Общество и новости",
+  "topic.news": "Новости и политика",
+  "topic.community": "Общество и социальные проекты",
+  "topic.religion": "Религия",
+
+  "topic_group.travel": "Путешествия и транспорт",
+  "topic.transport": "Автомобили и транспорт",
+  "topic.cities": "Города и регионы",
+  "topic.travel": "Путешествия и туризм",
+
+  "topic_group.entertainment": "Развлечения",
+  "topic.games": "Видеоигры",
+  "topic.movies": "Кино и сериалы",
+  "topic.blogs": "Личные блоги",
+  "topic.humor": "Юмор и развлечения",
+
   "start.intro": "Привет! Я CrossMatch: подбираю каналы для взаимного пиара.\n\nСкоро здесь можно будет добавить свой канал и получать подборки партнёров."
 }
