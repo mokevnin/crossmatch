@@ -5,5 +5,6 @@ package i18n
 // The messages of the catalog, one id per key. Add a message to locales/ru.json, then to every
 // other catalog, and run `mise run generate`.
 var (
+	RulesFull  = ID{key: "rules.full"}
 	StartIntro = ID{key: "start.intro"}
 )
