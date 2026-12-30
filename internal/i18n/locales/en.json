@@ -1,3 +1,53 @@
 {
+  "topic_group.business": "Business, finance and law",
+  "topic.business": "Business and sales",
+  "topic.crypto": "Cryptocurrencies",
+  "topic.marketing": "Marketing and advertising",
+  "topic.real_estate": "Real estate",
+  "topic.law": "Law and taxes",
+  "topic.finance": "Finance and investing",
+
+  "topic_group.home": "Home, family and shopping",
+  "topic.home": "Home and interiors",
+  "topic.food": "Food and cooking",
+  "topic.animals": "Animals and nature",
+  "topic.shopping": "Shopping and deals",
+  "topic.family": "Family and children",
+
+  "topic_group.health": "Health and lifestyle",
+  "topic.health": "Health and medicine",
+  "topic.beauty": "Beauty and fashion",
+  "topic.psychology": "Psychology and personal growth",
+  "topic.sports": "Sports and fitness",
+
+  "topic_group.knowledge": "Knowledge and technology",
+  "topic.tech": "IT and technology",
+  "topic.languages": "Foreign languages",
+  "topic.education": "Science, history and education",
+  "topic.careers": "Jobs and careers",
+
+  "topic_group.culture": "Culture and creativity",
+  "topic.art": "Art and design",
+  "topic.books": "Books and literature",
+  "topic.music": "Music",
+  "topic.photography": "Photography and video",
+  "topic.hobbies": "Hobbies and crafts",
+
+  "topic_group.society": "Society and news",
+  "topic.news": "News and politics",
+  "topic.community": "Society and community projects",
+  "topic.religion": "Religion",
+
+  "topic_group.travel": "Travel and transport",
+  "topic.transport": "Cars and transport",
+  "topic.cities": "Cities and regions",
+  "topic.travel": "Travel and tourism",
+
+  "topic_group.entertainment": "Entertainment",
+  "topic.games": "Video games",
+  "topic.movies": "Movies and TV shows",
+  "topic.blogs": "Personal blogs",
+  "topic.humor": "Humor and entertainment",
+
   "start.intro": "Hi! I'm CrossMatch: I match channels for mutual promotion.\n\nSoon you will be able to add your channel here and get suggestions of partners."
 }
