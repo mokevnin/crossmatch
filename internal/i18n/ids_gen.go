@@ -5,6 +5,48 @@ package i18n
 // The messages of the catalog, one id per key. Add a message to locales/ru.json, then to every
 // other catalog, and run `mise run generate`.
 var (
-	RulesFull  = ID{key: "rules.full"}
-	StartIntro = ID{key: "start.intro"}
+	RulesFull               = ID{key: "rules.full"}
+	StartIntro              = ID{key: "start.intro"}
+	TopicAnimals            = ID{key: "topic.animals"}
+	TopicArt                = ID{key: "topic.art"}
+	TopicBeauty             = ID{key: "topic.beauty"}
+	TopicBlogs              = ID{key: "topic.blogs"}
+	TopicBooks              = ID{key: "topic.books"}
+	TopicBusiness           = ID{key: "topic.business"}
+	TopicCareers            = ID{key: "topic.careers"}
+	TopicCities             = ID{key: "topic.cities"}
+	TopicCommunity          = ID{key: "topic.community"}
+	TopicCrypto             = ID{key: "topic.crypto"}
+	TopicEducation          = ID{key: "topic.education"}
+	TopicFamily             = ID{key: "topic.family"}
+	TopicFinance            = ID{key: "topic.finance"}
+	TopicFood               = ID{key: "topic.food"}
+	TopicGames              = ID{key: "topic.games"}
+	TopicHealth             = ID{key: "topic.health"}
+	TopicHobbies            = ID{key: "topic.hobbies"}
+	TopicHome               = ID{key: "topic.home"}
+	TopicHumor              = ID{key: "topic.humor"}
+	TopicLanguages          = ID{key: "topic.languages"}
+	TopicLaw                = ID{key: "topic.law"}
+	TopicMarketing          = ID{key: "topic.marketing"}
+	TopicMovies             = ID{key: "topic.movies"}
+	TopicMusic              = ID{key: "topic.music"}
+	TopicNews               = ID{key: "topic.news"}
+	TopicPhotography        = ID{key: "topic.photography"}
+	TopicPsychology         = ID{key: "topic.psychology"}
+	TopicRealEstate         = ID{key: "topic.real_estate"}
+	TopicReligion           = ID{key: "topic.religion"}
+	TopicShopping           = ID{key: "topic.shopping"}
+	TopicSports             = ID{key: "topic.sports"}
+	TopicTech               = ID{key: "topic.tech"}
+	TopicTransport          = ID{key: "topic.transport"}
+	TopicTravel             = ID{key: "topic.travel"}
+	TopicGroupBusiness      = ID{key: "topic_group.business"}
+	TopicGroupCulture       = ID{key: "topic_group.culture"}
+	TopicGroupEntertainment = ID{key: "topic_group.entertainment"}
+	TopicGroupHealth        = ID{key: "topic_group.health"}
+	TopicGroupHome          = ID{key: "topic_group.home"}
+	TopicGroupKnowledge     = ID{key: "topic_group.knowledge"}
+	TopicGroupSociety       = ID{key: "topic_group.society"}
+	TopicGroupTravel        = ID{key: "topic_group.travel"}
 )
